@@ -85,7 +85,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2128005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.ukn/blob/main/Configuration/Languages/UKN/res/UKNProgram.ico" alt="UKN Program" width="32" height="32"> |UKN Program        |
+| 2128005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.ukn/blob/main/Configuration/Languages/UKN/res/UKNProgram.ICO" alt="UKN Program" width="32" height="32"> |UKN Program        |
 
 <a name="links"></a>
 ## List of links created by the extension   
